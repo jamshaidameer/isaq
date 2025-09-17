@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Navbar from "../components/Navbar";
+import Navbar from "./components/Navbar";
 
 export default function HomePage() {
   return (
@@ -7,8 +7,8 @@ export default function HomePage() {
       <Navbar />
       <div className="mt-20 flex flex-col items-center">
         <Image
-          src="/profile.jpg"
-          alt="پروفائل"
+          src="/pic.jpg"
+          alt="pic"
           width={200}
           height={200}
           className="rounded-full shadow-lg mb-6"
